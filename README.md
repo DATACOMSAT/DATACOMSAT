@@ -1,18 +1,22 @@
-# DATACOMSAT — Independent Software & Educational Lab
+# DATACOMSAT
 
-> *"Penser à l'avenir par l'histoire et l'évolution, pour être fort, performant et utile."*
+> Precision software, built quietly.
 
-Independent software studio & research lab exploring **offline-first mobile applications, inclusive pedagogy, digital accessibility (WCAG 2.2 AAA / Okabe-Ito), and AI-assisted multi-agent software engineering**.
+Independent software lab by **DATACOMSAT**. We design **offline-first**, **privacy-respecting** and **accessible** systems — native mobile applications, modular content architectures, and inclusive educational tools.
 
-## Featured Project
+## Principles
 
-### [Kimoop Lab — Showcase & Demo APK](https://github.com/DATACOMSAT/kimoop-lab-showcase)
-An **offline-first, privacy-by-design (0 permissions)** native Android educational game designed for ages **5 to 99** across **4 strictly isolated age tiers**, **11 foundational pillars**, **5 interactive 1P & simultaneous 2P game modes**, and **multilingual culturally adapted content**.
+- **Offline-first** — works without a network, asks for nothing it does not need.
+- **Privacy by design** — no ads, no trackers, minimal permissions.
+- **Accessibility** — high contrast, color-safe palettes, readable type, calm pacing.
+- **Precision** — deterministic behaviour, automated tests, small and verifiable builds.
+- **AI-assisted craft** — tools assist; judgement, review and responsibility stay human.
 
-- **Native Kotlin & Jetpack Compose** (zero WebView, zero tracking, zero ads, 0 Android permissions)
-- **Accessibility-first**: WCAG 2.2 AAA contrast, colorblind-safe Okabe-Ito palettes + geometric symbols (`▲ ● ■ ◆`), reduced-motion & large-text support, configurable screen-time break alerts
-- **Modular signed `.dcpack` architecture** with deterministic anti-fatigue & adaptive progression engine
+## Featured
+
+### [Kimoop Lab](https://github.com/DATACOMSAT/kimoop-lab-showcase)
+A native Android educational game for ages **5 to 99**: offline-first, **0 permissions**, no ads, French / English / Arabic (RTL), with colorblind-safe symbols (`▲ ● ■ ◆`).
 
 ---
 
-**Intellectual Property Notice:** All projects, concepts, designs, educational curricula, and binaries presented under DATACOMSAT are **DATACOMSAT — All Rights Reserved / Tous droits réservés**, unless explicitly licensed otherwise in a specific repository.
+DATACOMSAT. All Rights Reserved. / Tous droits réservés.
