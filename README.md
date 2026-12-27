@@ -1,6 +1,6 @@
 # DATACOMSAT
 
-> Precision software, built quietly.
+> Offline-first software and inclusive educational tools.
 
 Independent software lab by **DATACOMSAT**. We design **offline-first**, **privacy-respecting** and **accessible** systems — native mobile applications, modular content architectures, and inclusive educational tools.
 
@@ -10,7 +10,6 @@ Independent software lab by **DATACOMSAT**. We design **offline-first**, **priva
 - **Privacy by design** — no ads, no trackers, minimal permissions.
 - **Accessibility** — high contrast, color-safe palettes, readable type, calm pacing.
 - **Precision** — deterministic behaviour, automated tests, small and verifiable builds.
-- **AI-assisted craft** — tools assist; judgement, review and responsibility stay human.
 
 ## Featured
 
