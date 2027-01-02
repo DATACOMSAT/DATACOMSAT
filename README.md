@@ -2,7 +2,7 @@
 
 > Free, local-first software and inclusive educational tools.
 
-**DATACOMSAT Lab** is an independent software lab signed **DATACOMSAT**. We design **local-first**, **privacy-respecting** and **accessible** systems — native mobile applications and defensive diagnostic tools. For now, everything we publish is free, educational and non-commercial.
+**DATACOMSAT Lab** is an independent software lab. We design **local-first**, **privacy-respecting** and **accessible** systems — native mobile applications and defensive diagnostic tools. For now, everything we publish is free, educational and non-commercial.
 
 ## Principles
 
@@ -21,4 +21,4 @@ The principles of DATACOMSAT Lab, in English and French.
 
 ---
 
-DATACOMSAT. All Rights Reserved. / Tous droits réservés.
+All Rights Reserved / Tous droits réservés.
