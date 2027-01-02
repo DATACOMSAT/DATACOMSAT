@@ -13,9 +13,6 @@
 
 ## Featured
 
-### [Kimoop Lab](https://github.com/DATACOMSAT/kimoop-lab-showcase)
-A native Android educational game for ages **5 to 21** (bands 5–12, 12–16 and 16–21): offline-first, **0 permissions**, no ads, French / English / Arabic (RTL), with colorblind-safe symbols (`▲ ● ■ ◆`).
-
 ### [VerifyNet](https://github.com/DATACOMSAT/verifynet)
 A local, read-only network, TLS and file integrity inspector for Windows and Linux. It connects to the network only when the user starts a TLS or DNS check.
 
